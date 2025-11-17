@@ -1,0 +1,882 @@
+[34m2025-11-15 18:15:24 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"Z4THofmCJU1bjCJljEZvm"} module=database app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[32m2025-11-15 18:15:24 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[32m2025-11-15 18:15:25 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[33m2025-11-15 18:15:25 [warn]  app is installed                            [39m module=application app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[32m2025-11-15 18:15:25 [info]  app installed successfully [v1.9.6]         [39m module=application app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[32m2025-11-15 18:15:25 [info]  [queue] gracefully shutting down...         [39m module=application app=main reqId=4ae9f6dd-c186-404f-ba26-c05b178866f4 dataSourceKey=main
+[34m2025-11-15 18:16:04 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"kR1e2QuOxoIH4oowEZxub"} module=database app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:04 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:04 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:04 [debug] init plugins                                [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[33m2025-11-15 18:16:04 [warn]  plugin not found Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[33mRequire stack:[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at requireModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:65:9)
+    at importModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:76:12)
+    at PluginManager.resolvePlugin (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:201:50)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:333:11)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5) meta={"code":"MODULE_NOT_FOUND","requireStack":["/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts"]} module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:04 [debug] loading app...                              [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:04 [info]  allocate worker id: 29                      [39m module=application method=load app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:04 [debug] loading plugins...                          [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:05 [debug] Registering task type: command              [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:05 [debug] Subscribed to background job topic: workflow.pendingExecution[39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:06 [debug] plugins loaded                              [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:06 [debug] loading locale resource...                  [39m module=application submodule=locale method=onAfterLoad app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[33m2025-11-15 18:16:06 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] locale resource loaded                      [39m module=application submodule=locale method=onAfterLoad app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] starting app...                             [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] loading custom collections                  [39m module=data-source-main method=loadCollections app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] loading collections...                      [39m module=database app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] collections loaded                          [39m module=database app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:07 [info]  memory queue storage file not found, skip   [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:16:07 [debug] connected to adapter, using memory? true    [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:07 [info]  write roles to ACL                          [39m module=acl method=writeRolesToACL app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:16:07 [info]  app has been started                        [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:07 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:07 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:23 [debug] start destroy app                           [39m module=application method=destory app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:23 [debug] stop app...                                 [39m module=application method=stop app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:17:23 [info]  [queue] gracefully shutting down...         [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:17:23 [info]  memory queue gracefully shutting down...    [39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:23 [debug] memory queue empty, no need to save to storage[39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:17:23 [info]  stopping workflow plugin before app (main) shutdown...[39m module=application app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:17:23 [info]  close db                                    [39m module=application method=stop app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[32m2025-11-15 18:17:23 [info]  app has stopped                             [39m module=application method=stop app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:23 [debug] emit afterDestroy                           [39m module=application method=destory app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:17:23 [debug] finish destroy app                          [39m module=application method=destory app=main reqId=d69eb52d-efa6-4711-93fb-bd3150262843 dataSourceKey=main
+[34m2025-11-15 18:19:03 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"7yvIqqZLGmGcgwVDSh-4X"} module=database app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:03 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:04 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:04 [debug] init plugins                                [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[33m2025-11-15 18:19:04 [warn]  plugin not found Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[33mRequire stack:[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at requireModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:65:9)
+    at importModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:76:12)
+    at PluginManager.resolvePlugin (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:201:50)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:333:11)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5) meta={"code":"MODULE_NOT_FOUND","requireStack":["/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts"]} module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:04 [debug] loading app...                              [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:04 [info]  allocate worker id: 17                      [39m module=application method=load app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:04 [debug] loading plugins...                          [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:05 [debug] Registering task type: command              [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:05 [debug] Subscribed to background job topic: workflow.pendingExecution[39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:06 [debug] plugins loaded                              [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:06 [debug] loading locale resource...                  [39m module=application submodule=locale method=onAfterLoad app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[33m2025-11-15 18:19:06 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:06 [debug] locale resource loaded                      [39m module=application submodule=locale method=onAfterLoad app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:07 [debug] starting app...                             [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:07 [debug] loading custom collections                  [39m module=data-source-main method=loadCollections app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:07 [debug] loading collections...                      [39m module=database app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:07 [debug] collections loaded                          [39m module=database app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:07 [info]  memory queue storage file not found, skip   [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:07 [debug] connected to adapter, using memory? true    [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:07 [info]  write roles to ACL                          [39m module=acl method=writeRolesToACL app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:19:07 [info]  app has been started                        [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:57 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getLang","skip":true} module=app submodule=getLang app=main reqId=9faba6c4-f7a4-421a-ab17-ee24262a5c2b dataSourceKey=main
+[34m2025-11-15 18:19:57 [debug] acl params                                  [39m module=app submodule=getLang app=main reqId=9faba6c4-f7a4-421a-ab17-ee24262a5c2b dataSourceKey=main
+[34m2025-11-15 18:19:57 [debug] acl parsedParams                            [39m module=app submodule=getLang app=main reqId=9faba6c4-f7a4-421a-ab17-ee24262a5c2b dataSourceKey=main
+[33m2025-11-15 18:19:57 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:19:58 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"pm","actionName":"listEnabled","skip":true} module=pm submodule=listEnabled app=main reqId=f90f101d-c3f7-4852-9e7f-a319d45b3349 dataSourceKey=main
+[34m2025-11-15 18:19:58 [debug] acl params                                  [39m module=pm submodule=listEnabled app=main reqId=f90f101d-c3f7-4852-9e7f-a319d45b3349 dataSourceKey=main
+[34m2025-11-15 18:19:58 [debug] acl parsedParams                            [39m module=pm submodule=listEnabled app=main reqId=f90f101d-c3f7-4852-9e7f-a319d45b3349 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"systemSettings","actionName":"get","skip":true} module=systemSettings submodule=get app=main reqId=3be19bdb-30a5-4d52-940d-e3c8424139d0 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] acl params                                  [39m module=systemSettings submodule=get app=main reqId=3be19bdb-30a5-4d52-940d-e3c8424139d0 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] acl parsedParams                            [39m module=systemSettings submodule=get app=main reqId=3be19bdb-30a5-4d52-940d-e3c8424139d0 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=2fd26bea-6b00-4636-95e3-19812e5e3f00 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=2fd26bea-6b00-4636-95e3-19812e5e3f00 dataSourceKey=main
+[34m2025-11-15 18:20:02 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=2fd26bea-6b00-4636-95e3-19812e5e3f00 dataSourceKey=main
+[34m2025-11-15 18:20:03 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"authenticators","actionName":"publicList","skip":true} module=authenticators submodule=publicList app=main reqId=3d48fa4c-d918-4a4e-97ed-5f69acbe3197 dataSourceKey=main
+[34m2025-11-15 18:20:03 [debug] acl params                                  [39m module=authenticators submodule=publicList app=main reqId=3d48fa4c-d918-4a4e-97ed-5f69acbe3197 dataSourceKey=main
+[34m2025-11-15 18:20:03 [debug] acl parsedParams                            [39m module=authenticators submodule=publicList app=main reqId=3d48fa4c-d918-4a4e-97ed-5f69acbe3197 dataSourceKey=main
+[34m2025-11-15 18:20:07 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:07 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:09 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"auth","actionName":"signIn","skip":true} module=auth submodule=signIn app=main reqId=ebd9e233-e49a-4d4c-bca6-7f17c11756c4 dataSourceKey=main
+[34m2025-11-15 18:20:09 [debug] acl params                                  [39m module=auth submodule=signIn app=main reqId=ebd9e233-e49a-4d4c-bca6-7f17c11756c4 dataSourceKey=main
+[34m2025-11-15 18:20:09 [debug] acl parsedParams                            [39m module=auth submodule=signIn app=main reqId=ebd9e233-e49a-4d4c-bca6-7f17c11756c4 dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"auth","actionName":"check","skip":true} module=auth submodule=check app=main reqId=d5b8ea0c-c553-45d4-9abd-0fdcdb4733ed dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] acl params                                  [39m module=auth submodule=check app=main reqId=d5b8ea0c-c553-45d4-9abd-0fdcdb4733ed dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] acl parsedParams                            [39m module=auth submodule=check app=main reqId=d5b8ea0c-c553-45d4-9abd-0fdcdb4733ed dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"roles","action":"check"},"resourceName":"roles","actionName":"check","skip":true} module=roles submodule=check app=main reqId=01039fa6-6ced-43e8-a565-c76954ce331c dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] acl params                                  [39m module=roles submodule=check app=main reqId=01039fa6-6ced-43e8-a565-c76954ce331c dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] acl parsedParams                            [39m module=roles submodule=check app=main reqId=01039fa6-6ced-43e8-a565-c76954ce331c dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"blockTemplates","actionName":"list","skip":true} module=blockTemplates submodule=list app=main reqId=d53e715e-7447-45bf-9dda-6111458ab1f3 dataSourceKey=main
+[34m2025-11-15 18:20:10 [debug] acl params                                  [39m module=blockTemplates submodule=list app=main reqId=d53e715e-7447-45bf-9dda-6111458ab1f3 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m module=blockTemplates submodule=list app=main reqId=d53e715e-7447-45bf-9dda-6111458ab1f3 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"userWorkflowTasks","actionName":"listMine","skip":true} module=userWorkflowTasks submodule=listMine app=main reqId=60f04e7f-7b8c-4bc5-9dd9-f3217cda5755 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl params                                  [39m module=userWorkflowTasks submodule=listMine app=main reqId=60f04e7f-7b8c-4bc5-9dd9-f3217cda5755 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m module=userWorkflowTasks submodule=listMine app=main reqId=60f04e7f-7b8c-4bc5-9dd9-f3217cda5755 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=5df94828-b430-4cd0-b3ec-7e09546fe73b dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=5df94828-b430-4cd0-b3ec-7e09546fe73b dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=5df94828-b430-4cd0-b3ec-7e09546fe73b dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"environmentVariables","action":"list"},"resourceName":"environmentVariables","actionName":"list","skip":true} app=main reqId=96d13a65-6991-4cbe-9445-a908d8ff30f0 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl params                                  [39m app=main reqId=96d13a65-6991-4cbe-9445-a908d8ff30f0 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m app=main reqId=96d13a65-6991-4cbe-9445-a908d8ff30f0 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"systemSettings","actionName":"get","skip":true} module=systemSettings submodule=get app=main reqId=b1530ee9-c6f8-496a-a3c4-74f25c2bcbaa dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl params                                  [39m module=systemSettings submodule=get app=main reqId=b1530ee9-c6f8-496a-a3c4-74f25c2bcbaa dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m module=systemSettings submodule=get app=main reqId=b1530ee9-c6f8-496a-a3c4-74f25c2bcbaa dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"desktopRoutes","actionName":"listAccessible","skip":true} module=desktopRoutes submodule=listAccessible app=main reqId=76f8d7ec-29cc-4ec8-becc-98fb7ac46c46 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl params                                  [39m module=desktopRoutes submodule=listAccessible app=main reqId=76f8d7ec-29cc-4ec8-becc-98fb7ac46c46 dataSourceKey=main
+[34m2025-11-15 18:20:11 [debug] acl parsedParams                            [39m module=desktopRoutes submodule=listAccessible app=main reqId=76f8d7ec-29cc-4ec8-becc-98fb7ac46c46 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"asyncTasks","actionName":"list","skip":true} module=asyncTasks submodule=list app=main reqId=733677b6-e2a4-4a05-a646-9e55668f9354 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=asyncTasks submodule=list app=main reqId=733677b6-e2a4-4a05-a646-9e55668f9354 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=asyncTasks submodule=list app=main reqId=733677b6-e2a4-4a05-a646-9e55668f9354 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"listEnabled"},"resourceName":"dataSources","actionName":"listEnabled","skip":true} module=dataSources submodule=listEnabled app=main reqId=79a8075b-82e6-4672-af26-d543a437e5c8 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=dataSources submodule=listEnabled app=main reqId=79a8075b-82e6-4672-af26-d543a437e5c8 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=dataSources submodule=listEnabled app=main reqId=79a8075b-82e6-4672-af26-d543a437e5c8 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppMessages","actionName":"count","skip":true} module=myInAppMessages submodule=count app=main reqId=486d9490-27b9-4c82-b7b8-682b2068e624 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=myInAppMessages submodule=count app=main reqId=486d9490-27b9-4c82-b7b8-682b2068e624 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=myInAppMessages submodule=count app=main reqId=486d9490-27b9-4c82-b7b8-682b2068e624 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"uiSchemaTemplates","action":"list"},"resourceName":"uiSchemaTemplates","actionName":"list","skip":true} module=uiSchemaTemplates submodule=list app=main reqId=16db9180-1d8c-4b62-83c2-ba948fb466da dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=uiSchemaTemplates submodule=list app=main reqId=16db9180-1d8c-4b62-83c2-ba948fb466da dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=uiSchemaTemplates submodule=list app=main reqId=16db9180-1d8c-4b62-83c2-ba948fb466da dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getInfo","skip":true} module=app submodule=getInfo app=main reqId=0899394b-e839-4a2f-a576-587b4a5f6629 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=app submodule=getInfo app=main reqId=0899394b-e839-4a2f-a576-587b4a5f6629 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=app submodule=getInfo app=main reqId=0899394b-e839-4a2f-a576-587b4a5f6629 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=52b9afcf-ee4a-41a5-9875-fce5d85c4088 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=52b9afcf-ee4a-41a5-9875-fce5d85c4088 dataSourceKey=main
+[34m2025-11-15 18:20:12 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=52b9afcf-ee4a-41a5-9875-fce5d85c4088 dataSourceKey=main
+[34m2025-11-15 18:20:34 [debug] start destroy app                           [39m module=application method=destory app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:34 [debug] stop app...                                 [39m module=application method=stop app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:20:34 [info]  [queue] gracefully shutting down...         [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:20:34 [info]  memory queue gracefully shutting down...    [39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:34 [debug] memory queue empty, no need to save to storage[39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:20:34 [info]  stopping workflow plugin before app (main) shutdown...[39m module=application app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:20:34 [info]  close db                                    [39m module=application method=stop app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[32m2025-11-15 18:20:34 [info]  app has stopped                             [39m module=application method=stop app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:34 [debug] emit afterDestroy                           [39m module=application method=destory app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:34 [debug] finish destroy app                          [39m module=application method=destory app=main reqId=cbc7afe8-47f5-4af4-8bf3-dc860bb4017e dataSourceKey=main
+[34m2025-11-15 18:20:49 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"i8Hu7hbKZ2hip_viF2U6M"} module=database app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:49 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:49 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:49 [debug] init plugins                                [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[33m2025-11-15 18:20:49 [warn]  plugin not found Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[33mRequire stack:[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at requireModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:65:9)
+    at importModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:76:12)
+    at PluginManager.resolvePlugin (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:201:50)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:333:11)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5) meta={"code":"MODULE_NOT_FOUND","requireStack":["/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts"]} module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:49 [debug] loading app...                              [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:49 [info]  allocate worker id: 6                       [39m module=application method=load app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:49 [debug] loading plugins...                          [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:50 [debug] Registering task type: command              [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:51 [debug] Subscribed to background job topic: workflow.pendingExecution[39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:51 [debug] plugins loaded                              [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:51 [debug] loading locale resource...                  [39m module=application submodule=locale method=onAfterLoad app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[33m2025-11-15 18:20:51 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] locale resource loaded                      [39m module=application submodule=locale method=onAfterLoad app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] starting app...                             [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] loading custom collections                  [39m module=data-source-main method=loadCollections app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] loading collections...                      [39m module=database app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] collections loaded                          [39m module=database app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:52 [info]  memory queue storage file not found, skip   [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:52 [debug] connected to adapter, using memory? true    [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:52 [info]  write roles to ACL                          [39m module=acl method=writeRolesToACL app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:20:52 [info]  app has been started                        [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:53 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getLang","skip":true} module=app submodule=getLang app=main reqId=1df99687-219c-4131-aac4-2e724b11fab7 dataSourceKey=main
+[34m2025-11-15 18:20:53 [debug] acl params                                  [39m module=app submodule=getLang app=main reqId=1df99687-219c-4131-aac4-2e724b11fab7 dataSourceKey=main
+[34m2025-11-15 18:20:53 [debug] acl parsedParams                            [39m module=app submodule=getLang app=main reqId=1df99687-219c-4131-aac4-2e724b11fab7 dataSourceKey=main
+[33m2025-11-15 18:20:53 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:20:54 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"pm","actionName":"listEnabled","skip":true} module=pm submodule=listEnabled app=main reqId=b08023bb-6411-4985-8e70-e00e7d3bd075 dataSourceKey=main
+[34m2025-11-15 18:20:54 [debug] acl params                                  [39m module=pm submodule=listEnabled app=main reqId=b08023bb-6411-4985-8e70-e00e7d3bd075 dataSourceKey=main
+[34m2025-11-15 18:20:54 [debug] acl parsedParams                            [39m module=pm submodule=listEnabled app=main reqId=b08023bb-6411-4985-8e70-e00e7d3bd075 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"auth","actionName":"check","skip":true} module=auth submodule=check app=main reqId=b3bebffc-a171-4ef0-a61a-eecdf2111a23 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=auth submodule=check app=main reqId=b3bebffc-a171-4ef0-a61a-eecdf2111a23 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=auth submodule=check app=main reqId=b3bebffc-a171-4ef0-a61a-eecdf2111a23 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"systemSettings","actionName":"get","skip":true} module=systemSettings submodule=get app=main reqId=594a16d4-426a-46be-8100-29b04ddb2902 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=systemSettings submodule=get app=main reqId=594a16d4-426a-46be-8100-29b04ddb2902 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=systemSettings submodule=get app=main reqId=594a16d4-426a-46be-8100-29b04ddb2902 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"roles","action":"check"},"resourceName":"roles","actionName":"check","skip":true} module=roles submodule=check app=main reqId=11ff1991-8f08-459e-b1c0-1bfd1b9fc34c dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=roles submodule=check app=main reqId=11ff1991-8f08-459e-b1c0-1bfd1b9fc34c dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=roles submodule=check app=main reqId=11ff1991-8f08-459e-b1c0-1bfd1b9fc34c dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"userWorkflowTasks","actionName":"listMine","skip":true} module=userWorkflowTasks submodule=listMine app=main reqId=51330203-889f-4ac2-8c39-cb8b3265ebe2 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=userWorkflowTasks submodule=listMine app=main reqId=51330203-889f-4ac2-8c39-cb8b3265ebe2 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=userWorkflowTasks submodule=listMine app=main reqId=51330203-889f-4ac2-8c39-cb8b3265ebe2 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"blockTemplates","actionName":"list","skip":true} module=blockTemplates submodule=list app=main reqId=8d519c7c-c9a5-447e-b516-8b09ec48106e dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=blockTemplates submodule=list app=main reqId=8d519c7c-c9a5-447e-b516-8b09ec48106e dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=blockTemplates submodule=list app=main reqId=8d519c7c-c9a5-447e-b516-8b09ec48106e dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=c240c22f-5299-4b08-a038-11409472fe00 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=c240c22f-5299-4b08-a038-11409472fe00 dataSourceKey=main
+[34m2025-11-15 18:20:56 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=c240c22f-5299-4b08-a038-11409472fe00 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"environmentVariables","action":"list"},"resourceName":"environmentVariables","actionName":"list","skip":true} app=main reqId=cec08e57-487d-4900-8bb3-b7a09cd98c13 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] acl params                                  [39m app=main reqId=cec08e57-487d-4900-8bb3-b7a09cd98c13 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] acl parsedParams                            [39m app=main reqId=cec08e57-487d-4900-8bb3-b7a09cd98c13 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"desktopRoutes","actionName":"listAccessible","skip":true} module=desktopRoutes submodule=listAccessible app=main reqId=5bda61d5-2d61-46ad-aac5-bcfa05162a67 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] acl params                                  [39m module=desktopRoutes submodule=listAccessible app=main reqId=5bda61d5-2d61-46ad-aac5-bcfa05162a67 dataSourceKey=main
+[34m2025-11-15 18:20:57 [debug] acl parsedParams                            [39m module=desktopRoutes submodule=listAccessible app=main reqId=5bda61d5-2d61-46ad-aac5-bcfa05162a67 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"asyncTasks","actionName":"list","skip":true} module=asyncTasks submodule=list app=main reqId=b60d6bcd-49cf-4c72-9c0d-4507b2e77c5a dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=asyncTasks submodule=list app=main reqId=b60d6bcd-49cf-4c72-9c0d-4507b2e77c5a dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=asyncTasks submodule=list app=main reqId=b60d6bcd-49cf-4c72-9c0d-4507b2e77c5a dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"listEnabled"},"resourceName":"dataSources","actionName":"listEnabled","skip":true} module=dataSources submodule=listEnabled app=main reqId=7caceca4-7bd8-4827-ae67-89bc7e1c15de dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=dataSources submodule=listEnabled app=main reqId=7caceca4-7bd8-4827-ae67-89bc7e1c15de dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=dataSources submodule=listEnabled app=main reqId=7caceca4-7bd8-4827-ae67-89bc7e1c15de dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"uiSchemaTemplates","action":"list"},"resourceName":"uiSchemaTemplates","actionName":"list","skip":true} module=uiSchemaTemplates submodule=list app=main reqId=e4a35955-2800-4cae-9021-a5eec1805dea dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=uiSchemaTemplates submodule=list app=main reqId=e4a35955-2800-4cae-9021-a5eec1805dea dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=uiSchemaTemplates submodule=list app=main reqId=e4a35955-2800-4cae-9021-a5eec1805dea dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getInfo","skip":true} module=app submodule=getInfo app=main reqId=dbe8b0a6-b4cf-4b66-88e4-2af959842e77 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=app submodule=getInfo app=main reqId=dbe8b0a6-b4cf-4b66-88e4-2af959842e77 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=app submodule=getInfo app=main reqId=dbe8b0a6-b4cf-4b66-88e4-2af959842e77 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppMessages","actionName":"count","skip":true} module=myInAppMessages submodule=count app=main reqId=29e26c3c-63e2-4459-b8b1-8c12b64b9bb4 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=myInAppMessages submodule=count app=main reqId=29e26c3c-63e2-4459-b8b1-8c12b64b9bb4 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=myInAppMessages submodule=count app=main reqId=29e26c3c-63e2-4459-b8b1-8c12b64b9bb4 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=1f47c624-c774-4ab3-8f12-803bb8070827 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=1f47c624-c774-4ab3-8f12-803bb8070827 dataSourceKey=main
+[34m2025-11-15 18:20:58 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=1f47c624-c774-4ab3-8f12-803bb8070827 dataSourceKey=main
+[34m2025-11-15 18:21:10 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"list"},"resourceName":"dataSources","actionName":"list","skip":true} module=dataSources submodule=list app=main reqId=888c515b-e010-4962-b187-a3efabdc155d dataSourceKey=main
+[34m2025-11-15 18:21:10 [debug] acl params                                  [39m module=dataSources submodule=list app=main reqId=888c515b-e010-4962-b187-a3efabdc155d dataSourceKey=main
+[34m2025-11-15 18:21:10 [debug] acl parsedParams                            [39m module=dataSources submodule=list app=main reqId=888c515b-e010-4962-b187-a3efabdc155d dataSourceKey=main
+[34m2025-11-15 18:21:18 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"list"},"resourceName":"dataSources","actionName":"list","skip":true} module=dataSources submodule=list app=main reqId=4092b35b-eab1-49ea-bd56-97a1bce5e863 dataSourceKey=main
+[34m2025-11-15 18:21:18 [debug] acl params                                  [39m module=dataSources submodule=list app=main reqId=4092b35b-eab1-49ea-bd56-97a1bce5e863 dataSourceKey=main
+[34m2025-11-15 18:21:18 [debug] acl parsedParams                            [39m module=dataSources submodule=list app=main reqId=4092b35b-eab1-49ea-bd56-97a1bce5e863 dataSourceKey=main
+[34m2025-11-15 18:21:28 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=152adcde-9c4e-4fe9-bfe7-364ae57f2586 dataSourceKey=main
+[34m2025-11-15 18:21:28 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=152adcde-9c4e-4fe9-bfe7-364ae57f2586 dataSourceKey=main
+[34m2025-11-15 18:21:28 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=152adcde-9c4e-4fe9-bfe7-364ae57f2586 dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=7886714c-c6f8-4eda-819c-5e1839e176ca dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=7886714c-c6f8-4eda-819c-5e1839e176ca dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=7886714c-c6f8-4eda-819c-5e1839e176ca dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"list"},"resourceName":"applications","actionName":"list","skip":true} module=applications submodule=list app=main reqId=8a996b5b-67e4-4b25-808a-c1d40e2c4fb6 dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] acl params                                  [39m module=applications submodule=list app=main reqId=8a996b5b-67e4-4b25-808a-c1d40e2c4fb6 dataSourceKey=main
+[34m2025-11-15 18:21:33 [debug] acl parsedParams                            [39m module=applications submodule=list app=main reqId=8a996b5b-67e4-4b25-808a-c1d40e2c4fb6 dataSourceKey=main
+[34m2025-11-15 18:21:42 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=ba5b07f5-df18-4f70-b6ee-c7220e9c241e dataSourceKey=main
+[34m2025-11-15 18:21:42 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=ba5b07f5-df18-4f70-b6ee-c7220e9c241e dataSourceKey=main
+[34m2025-11-15 18:21:42 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=ba5b07f5-df18-4f70-b6ee-c7220e9c241e dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=196bc404-8aac-45b1-a09e-48f982adb606 dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=196bc404-8aac-45b1-a09e-48f982adb606 dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=196bc404-8aac-45b1-a09e-48f982adb606 dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"pm","action":"list"},"resourceName":"pm","actionName":"list","skip":true} module=pm submodule=list app=main reqId=fe8bd336-d909-4e57-99f9-96f2989ecc76 dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] acl params                                  [39m module=pm submodule=list app=main reqId=fe8bd336-d909-4e57-99f9-96f2989ecc76 dataSourceKey=main
+[34m2025-11-15 18:21:43 [debug] acl parsedParams                            [39m module=pm submodule=list app=main reqId=fe8bd336-d909-4e57-99f9-96f2989ecc76 dataSourceKey=main
+[34m2025-11-15 18:21:49 [debug] start destroy app                           [39m module=application method=destory app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:21:49 [debug] stop app...                                 [39m module=application method=stop app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:21:49 [info]  [queue] gracefully shutting down...         [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:21:49 [info]  memory queue gracefully shutting down...    [39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:21:49 [debug] memory queue empty, no need to save to storage[39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:21:49 [info]  stopping workflow plugin before app (main) shutdown...[39m module=application app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:21:49 [info]  close db                                    [39m module=application method=stop app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[32m2025-11-15 18:21:49 [info]  app has stopped                             [39m module=application method=stop app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:21:49 [debug] emit afterDestroy                           [39m module=application method=destory app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:21:49 [debug] finish destroy app                          [39m module=application method=destory app=main reqId=e3b9b8ed-6f86-448b-a10e-42b194f42184 dataSourceKey=main
+[34m2025-11-15 18:21:58 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"3Ql0CD-Rs-utdGgc0Veqd"} module=database app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[32m2025-11-15 18:21:58 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[32m2025-11-15 18:21:58 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:21:58 [debug] init plugins                                [39m module=application app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[33m2025-11-15 18:21:59 [warn]  plugin not found Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[33mRequire stack:[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at requireModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:65:9)
+    at importModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:76:12)
+    at PluginManager.resolvePlugin (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:201:50)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:333:11)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5) meta={"code":"MODULE_NOT_FOUND","requireStack":["/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts"]} module=application app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:21:59 [debug] start destroy app                           [39m module=application method=destory app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:21:59 [debug] stop app...                                 [39m module=application method=stop app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[32m2025-11-15 18:21:59 [info]  [queue] gracefully shutting down...         [39m module=application app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[32m2025-11-15 18:21:59 [info]  close db                                    [39m module=application method=stop app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[32m2025-11-15 18:21:59 [info]  app has stopped                             [39m module=application method=stop app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:21:59 [debug] emit afterDestroy                           [39m module=application method=destory app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:21:59 [debug] finish destroy app                          [39m module=application method=destory app=main reqId=05b7389a-3576-4040-8fd6-119efd2c9e89 dataSourceKey=main
+[34m2025-11-15 18:22:09 [debug] create database instance: {"sync":{"alter":{"drop":false},"force":false},"logging":false,"dialect":"postgres","username":"nocobase-031620251114","database":"nocobase-db-031620251114","port":"5432","timezone":"+07:00","underscored":false,"pool":{},"migrator":{"context":{"app":{"appName":"main","name":"main"}}},"logger":{},"rawTimezone":"+07:00"}[39m meta={"databaseInstanceId":"Bx3DWECpXVaXTM77FP2D9"} module=database app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:09 [info]  add app main into supervisor                [39m module=application submodule=supervisor method=addApp app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:09 [info]  connection has been established successfully.[39m module=database method=auth app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:09 [debug] init plugins                                [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:22:09 [warn]  plugin not found Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[33mRequire stack:[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[33m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at requireModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:65:9)
+    at importModule (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:76:12)
+    at PluginManager.resolvePlugin (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:201:50)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:333:11)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5) meta={"code":"MODULE_NOT_FOUND","requireStack":["/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js","/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts"]} module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:09 [debug] loading app...                              [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:09 [info]  allocate worker id: 24                      [39m module=application method=load app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:09 [debug] loading plugins...                          [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:10 [debug] Registering task type: command              [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:10 [debug] Subscribed to background job topic: workflow.pendingExecution[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:11 [debug] plugins loaded                              [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:11 [debug] loading locale resource...                  [39m module=application submodule=locale method=onAfterLoad app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:22:11 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] locale resource loaded                      [39m module=application submodule=locale method=onAfterLoad app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] starting app...                             [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] loading custom collections                  [39m module=data-source-main method=loadCollections app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] loading collections...                      [39m module=database app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] collections loaded                          [39m module=database app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:12 [info]  memory queue storage file not found, skip   [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:12 [debug] connected to adapter, using memory? true    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:12 [info]  write roles to ACL                          [39m module=acl method=writeRolesToACL app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[32m2025-11-15 18:22:12 [info]  app has been started                        [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:15 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getLang","skip":true} module=app submodule=getLang app=main reqId=bca8c31e-a514-42cf-9bc5-e06207d31d76 dataSourceKey=main
+[34m2025-11-15 18:22:15 [debug] acl params                                  [39m module=app submodule=getLang app=main reqId=bca8c31e-a514-42cf-9bc5-e06207d31d76 dataSourceKey=main
+[34m2025-11-15 18:22:15 [debug] acl parsedParams                            [39m module=app submodule=getLang app=main reqId=bca8c31e-a514-42cf-9bc5-e06207d31d76 dataSourceKey=main
+[33m2025-11-15 18:22:15 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:22:17 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"pm","actionName":"listEnabled","skip":true} module=pm submodule=listEnabled app=main reqId=a304cb89-0ee2-4d07-9bdf-43aa4f79b6d1 dataSourceKey=main
+[34m2025-11-15 18:22:17 [debug] acl params                                  [39m module=pm submodule=listEnabled app=main reqId=a304cb89-0ee2-4d07-9bdf-43aa4f79b6d1 dataSourceKey=main
+[34m2025-11-15 18:22:17 [debug] acl parsedParams                            [39m module=pm submodule=listEnabled app=main reqId=a304cb89-0ee2-4d07-9bdf-43aa4f79b6d1 dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"auth","actionName":"check","skip":true} module=auth submodule=check app=main reqId=b52355d0-fe43-4fa4-b65f-790a1b0a9700 dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] acl params                                  [39m module=auth submodule=check app=main reqId=b52355d0-fe43-4fa4-b65f-790a1b0a9700 dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] acl parsedParams                            [39m module=auth submodule=check app=main reqId=b52355d0-fe43-4fa4-b65f-790a1b0a9700 dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"systemSettings","actionName":"get","skip":true} module=systemSettings submodule=get app=main reqId=5237b67e-f2fa-4b65-bc64-3fbc9e10065b dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] acl params                                  [39m module=systemSettings submodule=get app=main reqId=5237b67e-f2fa-4b65-bc64-3fbc9e10065b dataSourceKey=main
+[34m2025-11-15 18:22:18 [debug] acl parsedParams                            [39m module=systemSettings submodule=get app=main reqId=5237b67e-f2fa-4b65-bc64-3fbc9e10065b dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"roles","action":"check"},"resourceName":"roles","actionName":"check","skip":true} module=roles submodule=check app=main reqId=ec50889e-98b9-422f-88ab-474094e08b58 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m module=roles submodule=check app=main reqId=ec50889e-98b9-422f-88ab-474094e08b58 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m module=roles submodule=check app=main reqId=ec50889e-98b9-422f-88ab-474094e08b58 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"blockTemplates","actionName":"list","skip":true} module=blockTemplates submodule=list app=main reqId=fb9a2bd2-5549-4928-9266-d943cdd84d71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m module=blockTemplates submodule=list app=main reqId=fb9a2bd2-5549-4928-9266-d943cdd84d71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m module=blockTemplates submodule=list app=main reqId=fb9a2bd2-5549-4928-9266-d943cdd84d71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"userWorkflowTasks","actionName":"listMine","skip":true} module=userWorkflowTasks submodule=listMine app=main reqId=45df44ea-c0a2-4d2f-9ec8-0119ca139f71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m module=userWorkflowTasks submodule=listMine app=main reqId=45df44ea-c0a2-4d2f-9ec8-0119ca139f71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m module=userWorkflowTasks submodule=listMine app=main reqId=45df44ea-c0a2-4d2f-9ec8-0119ca139f71 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=197430e6-6dd4-4ee8-8b7f-e7bb6f6a3919 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=197430e6-6dd4-4ee8-8b7f-e7bb6f6a3919 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=197430e6-6dd4-4ee8-8b7f-e7bb6f6a3919 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"environmentVariables","action":"list"},"resourceName":"environmentVariables","actionName":"list","skip":true} app=main reqId=75d43f2c-6133-4c56-b020-27a5e2c3d022 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m app=main reqId=75d43f2c-6133-4c56-b020-27a5e2c3d022 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m app=main reqId=75d43f2c-6133-4c56-b020-27a5e2c3d022 dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"desktopRoutes","actionName":"listAccessible","skip":true} module=desktopRoutes submodule=listAccessible app=main reqId=6b864370-8581-46fd-bbfd-4ffcac48d49d dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl params                                  [39m module=desktopRoutes submodule=listAccessible app=main reqId=6b864370-8581-46fd-bbfd-4ffcac48d49d dataSourceKey=main
+[34m2025-11-15 18:22:19 [debug] acl parsedParams                            [39m module=desktopRoutes submodule=listAccessible app=main reqId=6b864370-8581-46fd-bbfd-4ffcac48d49d dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"asyncTasks","actionName":"list","skip":true} module=asyncTasks submodule=list app=main reqId=26a18979-11b7-4dda-92cf-14c3763a171e dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=asyncTasks submodule=list app=main reqId=26a18979-11b7-4dda-92cf-14c3763a171e dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=asyncTasks submodule=list app=main reqId=26a18979-11b7-4dda-92cf-14c3763a171e dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"listEnabled"},"resourceName":"dataSources","actionName":"listEnabled","skip":true} module=dataSources submodule=listEnabled app=main reqId=b3f245b5-b350-445b-a26d-5c53eb8c3eca dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=dataSources submodule=listEnabled app=main reqId=b3f245b5-b350-445b-a26d-5c53eb8c3eca dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=dataSources submodule=listEnabled app=main reqId=b3f245b5-b350-445b-a26d-5c53eb8c3eca dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppMessages","actionName":"count","skip":true} module=myInAppMessages submodule=count app=main reqId=3982411c-e295-4007-a816-7dc3b0245d98 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=myInAppMessages submodule=count app=main reqId=3982411c-e295-4007-a816-7dc3b0245d98 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=myInAppMessages submodule=count app=main reqId=3982411c-e295-4007-a816-7dc3b0245d98 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"pm","action":"list"},"resourceName":"pm","actionName":"list","skip":true} module=pm submodule=list app=main reqId=90c70f33-b42d-4236-a2d8-e904971d5281 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=pm submodule=list app=main reqId=90c70f33-b42d-4236-a2d8-e904971d5281 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=pm submodule=list app=main reqId=90c70f33-b42d-4236-a2d8-e904971d5281 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"uiSchemaTemplates","action":"list"},"resourceName":"uiSchemaTemplates","actionName":"list","skip":true} module=uiSchemaTemplates submodule=list app=main reqId=66f39fb9-4f56-4439-9a1e-35ee61b604d1 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=uiSchemaTemplates submodule=list app=main reqId=66f39fb9-4f56-4439-9a1e-35ee61b604d1 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=uiSchemaTemplates submodule=list app=main reqId=66f39fb9-4f56-4439-9a1e-35ee61b604d1 dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getInfo","skip":true} module=app submodule=getInfo app=main reqId=5a986183-0cd6-4782-be98-89652fc5da0c dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl params                                  [39m module=app submodule=getInfo app=main reqId=5a986183-0cd6-4782-be98-89652fc5da0c dataSourceKey=main
+[34m2025-11-15 18:22:20 [debug] acl parsedParams                            [39m module=app submodule=getInfo app=main reqId=5a986183-0cd6-4782-be98-89652fc5da0c dataSourceKey=main
+[34m2025-11-15 18:22:21 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=884781d3-67cc-40b5-b09b-1ba5ba244874 dataSourceKey=main
+[34m2025-11-15 18:22:21 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=884781d3-67cc-40b5-b09b-1ba5ba244874 dataSourceKey=main
+[34m2025-11-15 18:22:21 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=884781d3-67cc-40b5-b09b-1ba5ba244874 dataSourceKey=main
+[34m2025-11-15 18:22:32 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"pm","action":"get"},"resourceName":"pm","actionName":"get","skip":true} module=pm submodule=get app=main reqId=c3c77977-470a-45c8-9ae6-712dbe6c2c33 dataSourceKey=main
+[34m2025-11-15 18:22:32 [debug] acl params                                  [39m module=pm submodule=get app=main reqId=c3c77977-470a-45c8-9ae6-712dbe6c2c33 dataSourceKey=main
+[34m2025-11-15 18:22:32 [debug] acl parsedParams                            [39m module=pm submodule=get app=main reqId=c3c77977-470a-45c8-9ae6-712dbe6c2c33 dataSourceKey=main
+[34m2025-11-15 18:23:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:23:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:24:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:24:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:25:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:25:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:25:56 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"pm","action":"get"},"resourceName":"pm","actionName":"get","skip":true} module=pm submodule=get app=main reqId=42df3941-e334-4458-9e5b-716354e2dc00 dataSourceKey=main
+[34m2025-11-15 18:25:56 [debug] acl params                                  [39m module=pm submodule=get app=main reqId=42df3941-e334-4458-9e5b-716354e2dc00 dataSourceKey=main
+[34m2025-11-15 18:25:56 [debug] acl parsedParams                            [39m module=pm submodule=get app=main reqId=42df3941-e334-4458-9e5b-716354e2dc00 dataSourceKey=main
+[34m2025-11-15 18:26:11 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=488dba0d-8836-453b-a2df-874f54348e3f dataSourceKey=main
+[34m2025-11-15 18:26:11 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=488dba0d-8836-453b-a2df-874f54348e3f dataSourceKey=main
+[34m2025-11-15 18:26:11 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=488dba0d-8836-453b-a2df-874f54348e3f dataSourceKey=main
+[34m2025-11-15 18:26:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:26:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:26:13 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"listPinned"},"resourceName":"applications","actionName":"listPinned","skip":true} module=applications submodule=listPinned app=main reqId=a8f5cc9e-0c9e-4a10-959b-18622d72149a dataSourceKey=main
+[34m2025-11-15 18:26:13 [debug] acl params                                  [39m module=applications submodule=listPinned app=main reqId=a8f5cc9e-0c9e-4a10-959b-18622d72149a dataSourceKey=main
+[34m2025-11-15 18:26:13 [debug] acl parsedParams                            [39m module=applications submodule=listPinned app=main reqId=a8f5cc9e-0c9e-4a10-959b-18622d72149a dataSourceKey=main
+[34m2025-11-15 18:26:14 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"applications","action":"list"},"resourceName":"applications","actionName":"list","skip":true} module=applications submodule=list app=main reqId=2e8ee2a7-f0d2-4406-9333-73fd95beac48 dataSourceKey=main
+[34m2025-11-15 18:26:14 [debug] acl params                                  [39m module=applications submodule=list app=main reqId=2e8ee2a7-f0d2-4406-9333-73fd95beac48 dataSourceKey=main
+[34m2025-11-15 18:26:14 [debug] acl parsedParams                            [39m module=applications submodule=list app=main reqId=2e8ee2a7-f0d2-4406-9333-73fd95beac48 dataSourceKey=main
+[34m2025-11-15 18:26:17 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=caa44aca-6555-41f8-9022-bd3e85300408 dataSourceKey=main
+[34m2025-11-15 18:26:17 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=caa44aca-6555-41f8-9022-bd3e85300408 dataSourceKey=main
+[34m2025-11-15 18:26:17 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=caa44aca-6555-41f8-9022-bd3e85300408 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=ffa36ab8-7f2d-46f9-8c64-1739356d0b54 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=ffa36ab8-7f2d-46f9-8c64-1739356d0b54 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=ffa36ab8-7f2d-46f9-8c64-1739356d0b54 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=75630447-8e6c-4167-9eb3-81c798c2c54d dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=75630447-8e6c-4167-9eb3-81c798c2c54d dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=75630447-8e6c-4167-9eb3-81c798c2c54d dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=5c511c42-15e6-4a54-a582-929dc35dddc8 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=5c511c42-15e6-4a54-a582-929dc35dddc8 dataSourceKey=main
+[34m2025-11-15 18:26:18 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=5c511c42-15e6-4a54-a582-929dc35dddc8 dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=f59b5dca-6670-40c6-8819-d23adfacebf7 dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=f59b5dca-6670-40c6-8819-d23adfacebf7 dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=f59b5dca-6670-40c6-8819-d23adfacebf7 dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=ad7e7746-130c-4d7e-8abc-37c4791e6a5b dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=ad7e7746-130c-4d7e-8abc-37c4791e6a5b dataSourceKey=main
+[34m2025-11-15 18:26:20 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=ad7e7746-130c-4d7e-8abc-37c4791e6a5b dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=6cb5a638-8d07-4468-b5a5-6af046408d32 dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=6cb5a638-8d07-4468-b5a5-6af046408d32 dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=6cb5a638-8d07-4468-b5a5-6af046408d32 dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppChannels","actionName":"list","skip":true} module=myInAppChannels submodule=list app=main reqId=d9291175-934c-4299-b381-7e05b53108ed dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] acl params                                  [39m module=myInAppChannels submodule=list app=main reqId=d9291175-934c-4299-b381-7e05b53108ed dataSourceKey=main
+[34m2025-11-15 18:26:21 [debug] acl parsedParams                            [39m module=myInAppChannels submodule=list app=main reqId=d9291175-934c-4299-b381-7e05b53108ed dataSourceKey=main
+[34m2025-11-15 18:26:43 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"users","action":"list"},"resourceName":"users","actionName":"list","skip":true} module=users submodule=list app=main reqId=53a83cd2-5db9-4152-87d1-a8f3c3d3f735 dataSourceKey=main
+[34m2025-11-15 18:26:43 [debug] acl params                                  [39m module=users submodule=list app=main reqId=53a83cd2-5db9-4152-87d1-a8f3c3d3f735 dataSourceKey=main
+[34m2025-11-15 18:26:43 [debug] acl parsedParams                            [39m module=users submodule=list app=main reqId=53a83cd2-5db9-4152-87d1-a8f3c3d3f735 dataSourceKey=main
+[34m2025-11-15 18:27:04 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"themeConfig","action":"update"},"resourceName":"themeConfig","actionName":"update","skip":true} module=themeConfig submodule=update/2 app=main reqId=cff0efae-0b12-41c8-babc-b7e48b8d56c0 dataSourceKey=main
+[34m2025-11-15 18:27:04 [debug] acl params                                  [39m module=themeConfig submodule=update/2 app=main reqId=cff0efae-0b12-41c8-babc-b7e48b8d56c0 dataSourceKey=main
+[34m2025-11-15 18:27:04 [debug] acl parsedParams                            [39m module=themeConfig submodule=update/2 app=main reqId=cff0efae-0b12-41c8-babc-b7e48b8d56c0 dataSourceKey=main
+[34m2025-11-15 18:27:05 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=f79aa653-98b8-4251-b399-4a3558ba44a6 dataSourceKey=main
+[34m2025-11-15 18:27:05 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=f79aa653-98b8-4251-b399-4a3558ba44a6 dataSourceKey=main
+[34m2025-11-15 18:27:05 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=f79aa653-98b8-4251-b399-4a3558ba44a6 dataSourceKey=main
+[34m2025-11-15 18:27:11 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"apiKeys","action":"list"},"resourceName":"apiKeys","actionName":"list","skip":true} module=apiKeys submodule=list app=main reqId=2f668288-9ab1-4e3a-ae2c-9ca36c68c94e dataSourceKey=main
+[34m2025-11-15 18:27:11 [debug] acl params                                  [39m module=apiKeys submodule=list app=main reqId=2f668288-9ab1-4e3a-ae2c-9ca36c68c94e dataSourceKey=main
+[34m2025-11-15 18:27:11 [debug] acl parsedParams                            [39m module=apiKeys submodule=list app=main reqId=2f668288-9ab1-4e3a-ae2c-9ca36c68c94e dataSourceKey=main
+[34m2025-11-15 18:27:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:27:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:27:30 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"list"},"resourceName":"dataSources","actionName":"list","skip":true} module=dataSources submodule=list app=main reqId=7b31640e-eeec-463e-9f2a-7dea4da372fb dataSourceKey=main
+[34m2025-11-15 18:27:30 [debug] acl params                                  [39m module=dataSources submodule=list app=main reqId=7b31640e-eeec-463e-9f2a-7dea4da372fb dataSourceKey=main
+[34m2025-11-15 18:27:30 [debug] acl parsedParams                            [39m module=dataSources submodule=list app=main reqId=7b31640e-eeec-463e-9f2a-7dea4da372fb dataSourceKey=main
+[34m2025-11-15 18:27:32 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collectionCategories","action":"list"},"resourceName":"collectionCategories","actionName":"list","skip":true} module=collectionCategories submodule=list app=main reqId=9e0e2c26-4631-4eba-8e52-89b43f483e58 dataSourceKey=main
+[34m2025-11-15 18:27:32 [debug] acl params                                  [39m module=collectionCategories submodule=list app=main reqId=9e0e2c26-4631-4eba-8e52-89b43f483e58 dataSourceKey=main
+[34m2025-11-15 18:27:32 [debug] acl parsedParams                            [39m module=collectionCategories submodule=list app=main reqId=9e0e2c26-4631-4eba-8e52-89b43f483e58 dataSourceKey=main
+[34m2025-11-15 18:27:33 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"list"},"resourceName":"collections","actionName":"list","skip":true} module=collections submodule=list app=main reqId=a114390b-b4e1-42bb-ad33-8f10d310b5ad dataSourceKey=main
+[34m2025-11-15 18:27:33 [debug] acl params                                  [39m module=collections submodule=list app=main reqId=a114390b-b4e1-42bb-ad33-8f10d310b5ad dataSourceKey=main
+[34m2025-11-15 18:27:33 [debug] acl parsedParams                            [39m module=collections submodule=list app=main reqId=a114390b-b4e1-42bb-ad33-8f10d310b5ad dataSourceKey=main
+[34m2025-11-15 18:27:36 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"list"},"resourceName":"fields","actionName":"list","skip":true} module=collections/departments/fields submodule=list app=main reqId=a78d532c-d294-4eff-9471-440c7fb3077e dataSourceKey=main
+[34m2025-11-15 18:27:36 [debug] acl params                                  [39m module=collections/departments/fields submodule=list app=main reqId=a78d532c-d294-4eff-9471-440c7fb3077e dataSourceKey=main
+[34m2025-11-15 18:27:36 [debug] acl parsedParams                            [39m module=collections/departments/fields submodule=list app=main reqId=a78d532c-d294-4eff-9471-440c7fb3077e dataSourceKey=main
+[34m2025-11-15 18:27:46 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dbViews","action":"list"},"resourceName":"dbViews","actionName":"list","skip":true} module=dbViews submodule=list app=main reqId=fe0492fc-5616-44f9-b94b-efff97661bb4 dataSourceKey=main
+[34m2025-11-15 18:27:46 [debug] acl params                                  [39m module=dbViews submodule=list app=main reqId=fe0492fc-5616-44f9-b94b-efff97661bb4 dataSourceKey=main
+[34m2025-11-15 18:27:46 [debug] acl parsedParams                            [39m module=dbViews submodule=list app=main reqId=fe0492fc-5616-44f9-b94b-efff97661bb4 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"list"},"resourceName":"collections","actionName":"list","skip":true} module=collections submodule=list app=main reqId=2989ec3d-cdac-4698-85f0-c3e87fd61f11 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] acl params                                  [39m module=collections submodule=list app=main reqId=2989ec3d-cdac-4698-85f0-c3e87fd61f11 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] acl parsedParams                            [39m module=collections submodule=list app=main reqId=2989ec3d-cdac-4698-85f0-c3e87fd61f11 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"graphPositions","action":"list"},"resourceName":"graphPositions","actionName":"list","skip":true} module=graphPositions submodule=list app=main reqId=608ab0e9-8637-4e9a-bc3b-7a38575372e4 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] acl params                                  [39m module=graphPositions submodule=list app=main reqId=608ab0e9-8637-4e9a-bc3b-7a38575372e4 dataSourceKey=main
+[34m2025-11-15 18:27:53 [debug] acl parsedParams                            [39m module=graphPositions submodule=list app=main reqId=608ab0e9-8637-4e9a-bc3b-7a38575372e4 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"graphPositions","action":"create"},"resourceName":"graphPositions","actionName":"create","skip":true} module=graphPositions submodule=create app=main reqId=5e8cdd1c-3a3a-44b8-be94-80c15f095b87 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] acl params                                  [39m module=graphPositions submodule=create app=main reqId=5e8cdd1c-3a3a-44b8-be94-80c15f095b87 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] acl parsedParams                            [39m module=graphPositions submodule=create app=main reqId=5e8cdd1c-3a3a-44b8-be94-80c15f095b87 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"graphPositions","action":"list"},"resourceName":"graphPositions","actionName":"list","skip":true} module=graphPositions submodule=list app=main reqId=18071c57-16bc-4a1f-841c-7bd0d68ee2a2 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] acl params                                  [39m module=graphPositions submodule=list app=main reqId=18071c57-16bc-4a1f-841c-7bd0d68ee2a2 dataSourceKey=main
+[34m2025-11-15 18:27:54 [debug] acl parsedParams                            [39m module=graphPositions submodule=list app=main reqId=18071c57-16bc-4a1f-841c-7bd0d68ee2a2 dataSourceKey=main
+[34m2025-11-15 18:28:04 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"list"},"resourceName":"collections","actionName":"list","skip":true} module=collections submodule=list app=main reqId=d6b48403-2381-4331-b3e2-8d4b996916e3 dataSourceKey=main
+[34m2025-11-15 18:28:04 [debug] acl params                                  [39m module=collections submodule=list app=main reqId=d6b48403-2381-4331-b3e2-8d4b996916e3 dataSourceKey=main
+[34m2025-11-15 18:28:04 [debug] acl parsedParams                            [39m module=collections submodule=list app=main reqId=d6b48403-2381-4331-b3e2-8d4b996916e3 dataSourceKey=main
+[34m2025-11-15 18:28:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:28:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:28:51 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"create"},"resourceName":"collections","actionName":"create","skip":true} module=collections submodule=create app=main reqId=da9e8e8e-ffcc-4647-869e-af61b95c0151 dataSourceKey=main
+[34m2025-11-15 18:28:51 [debug] acl params                                  [39m module=collections submodule=create app=main reqId=da9e8e8e-ffcc-4647-869e-af61b95c0151 dataSourceKey=main
+[34m2025-11-15 18:28:51 [debug] acl parsedParams                            [39m module=collections submodule=create app=main reqId=da9e8e8e-ffcc-4647-869e-af61b95c0151 dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:28:52 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.data-source-main[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"list"},"resourceName":"collections","actionName":"list","skip":true} module=collections submodule=list app=main reqId=78f1a797-d9a1-428d-9849-50a6d4826644 dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] acl params                                  [39m module=collections submodule=list app=main reqId=78f1a797-d9a1-428d-9849-50a6d4826644 dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] acl parsedParams                            [39m module=collections submodule=list app=main reqId=78f1a797-d9a1-428d-9849-50a6d4826644 dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=dd966665-27af-423a-bebf-e91c3c9e9c89 dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=dd966665-27af-423a-bebf-e91c3c9e9c89 dataSourceKey=main
+[34m2025-11-15 18:28:52 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=dd966665-27af-423a-bebf-e91c3c9e9c89 dataSourceKey=main
+[34m2025-11-15 18:28:57 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"list"},"resourceName":"fields","actionName":"list","skip":true} module=collections/last_trx/fields submodule=list app=main reqId=6899d75d-3d58-4bdb-9eb3-1031ce844c5b dataSourceKey=main
+[34m2025-11-15 18:28:57 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=list app=main reqId=6899d75d-3d58-4bdb-9eb3-1031ce844c5b dataSourceKey=main
+[34m2025-11-15 18:28:57 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=list app=main reqId=6899d75d-3d58-4bdb-9eb3-1031ce844c5b dataSourceKey=main
+[34m2025-11-15 18:29:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:29:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"create"},"resourceName":"fields","actionName":"create","skip":true} module=collections/last_trx/fields submodule=create app=main reqId=f387e6cd-4800-4f9a-b6e3-886912b1e95d dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=create app=main reqId=f387e6cd-4800-4f9a-b6e3-886912b1e95d dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=create app=main reqId=f387e6cd-4800-4f9a-b6e3-886912b1e95d dataSourceKey=main
+[33m2025-11-15 18:29:42 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:29:42 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.data-source-main[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"list"},"resourceName":"fields","actionName":"list","skip":true} module=collections/last_trx/fields submodule=list app=main reqId=b8bce4a3-cc9b-464b-b2fb-21ca9cc46d5f dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=list app=main reqId=b8bce4a3-cc9b-464b-b2fb-21ca9cc46d5f dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=list app=main reqId=b8bce4a3-cc9b-464b-b2fb-21ca9cc46d5f dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=56f001bf-11d2-45ae-9e0a-a3347309879b dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=56f001bf-11d2-45ae-9e0a-a3347309879b dataSourceKey=main
+[34m2025-11-15 18:29:42 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=56f001bf-11d2-45ae-9e0a-a3347309879b dataSourceKey=main
+[34m2025-11-15 18:30:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:30:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:30:24 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"create"},"resourceName":"fields","actionName":"create","skip":true} module=collections/last_trx/fields submodule=create app=main reqId=701861bd-1431-4051-9159-27ef7365d212 dataSourceKey=main
+[34m2025-11-15 18:30:24 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=create app=main reqId=701861bd-1431-4051-9159-27ef7365d212 dataSourceKey=main
+[34m2025-11-15 18:30:24 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=create app=main reqId=701861bd-1431-4051-9159-27ef7365d212 dataSourceKey=main
+[33m2025-11-15 18:30:25 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localization[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[33m2025-11-15 18:30:25 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.data-source-main[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"list"},"resourceName":"fields","actionName":"list","skip":true} module=collections/last_trx/fields submodule=list app=main reqId=4ec91f7b-844b-48cf-a5d9-114b3cecd92e dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=list app=main reqId=4ec91f7b-844b-48cf-a5d9-114b3cecd92e dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=list app=main reqId=4ec91f7b-844b-48cf-a5d9-114b3cecd92e dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=29a71edf-af34-4783-a7bc-9ab0ab69626f dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=29a71edf-af34-4783-a7bc-9ab0ab69626f dataSourceKey=main
+[34m2025-11-15 18:30:25 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=29a71edf-af34-4783-a7bc-9ab0ab69626f dataSourceKey=main
+[34m2025-11-15 18:30:40 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"fields","action":"list"},"resourceName":"fields","actionName":"list","skip":true} module=collections/last_trx/fields submodule=list app=main reqId=5e4224b8-1fb9-4fea-84b7-2bf9561e025e dataSourceKey=main
+[34m2025-11-15 18:30:40 [debug] acl params                                  [39m module=collections/last_trx/fields submodule=list app=main reqId=5e4224b8-1fb9-4fea-84b7-2bf9561e025e dataSourceKey=main
+[34m2025-11-15 18:30:40 [debug] acl parsedParams                            [39m module=collections/last_trx/fields submodule=list app=main reqId=5e4224b8-1fb9-4fea-84b7-2bf9561e025e dataSourceKey=main
+[34m2025-11-15 18:31:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:31:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:32:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:32:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:33:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:33:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:34:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:34:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:35:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:35:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:36:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:36:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:37:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:37:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:38:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:38:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:39:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:39:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:40:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:40:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:41:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:41:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:42:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:42:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:43:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:43:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:44:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:44:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:45:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:45:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:46:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:46:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:47:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:47:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:48:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:48:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:49:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:49:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:50:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:50:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:51:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:51:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:52:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:52:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:53:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:53:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:54:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:54:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:55:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:55:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:56:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:56:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:57:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:57:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:58:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:58:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:59:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 18:59:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:00:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:00:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:01:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:01:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:02:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:02:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:03:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:03:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:04:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:04:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:05:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:05:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:06:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:06:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:07:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:07:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:08:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:08:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:09:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:09:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:10:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:10:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:11:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:11:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:12:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:12:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:13:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:13:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:14:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:14:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:15:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:15:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:16:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:16:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:17:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:17:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:18:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:18:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:19:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:19:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:20:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:20:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:21:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:21:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:22:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:22:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:23:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:23:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:24:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:24:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:25:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:25:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:26:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:26:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:27:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:27:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:28:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:28:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:29:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:29:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:30:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:30:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:31:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:31:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:32:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:32:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:33:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:33:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:34:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:34:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:35:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:35:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:36:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:36:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:37:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:37:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:38:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:38:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:39:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 19:39:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:10:45 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getLang","skip":true} module=app submodule=getLang app=main reqId=02a5349c-a534-41aa-886b-31025defed3d dataSourceKey=main
+[34m2025-11-15 21:10:45 [debug] acl params                                  [39m module=app submodule=getLang app=main reqId=02a5349c-a534-41aa-886b-31025defed3d dataSourceKey=main
+[34m2025-11-15 21:10:45 [debug] acl parsedParams                            [39m module=app submodule=getLang app=main reqId=02a5349c-a534-41aa-886b-31025defed3d dataSourceKey=main
+[33m2025-11-15 21:10:45 [warn]  [PubSubManager] adapter is not exist or not connected, cannot publish message to channel main.sync.localeManager[39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:10:48 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:10:48 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:10:48 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"pm","actionName":"listEnabled","skip":true} module=pm submodule=listEnabled app=main reqId=291ff41f-585c-41c4-acb5-d3c654862510 dataSourceKey=main
+[34m2025-11-15 21:10:48 [debug] acl params                                  [39m module=pm submodule=listEnabled app=main reqId=291ff41f-585c-41c4-acb5-d3c654862510 dataSourceKey=main
+[34m2025-11-15 21:10:48 [debug] acl parsedParams                            [39m module=pm submodule=listEnabled app=main reqId=291ff41f-585c-41c4-acb5-d3c654862510 dataSourceKey=main
+[34m2025-11-15 21:10:51 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"auth","actionName":"check","skip":true} module=auth submodule=check app=main reqId=e244ebd5-f213-4190-8176-59ae830d984d dataSourceKey=main
+[34m2025-11-15 21:10:51 [debug] acl params                                  [39m module=auth submodule=check app=main reqId=e244ebd5-f213-4190-8176-59ae830d984d dataSourceKey=main
+[34m2025-11-15 21:10:51 [debug] acl parsedParams                            [39m module=auth submodule=check app=main reqId=e244ebd5-f213-4190-8176-59ae830d984d dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"systemSettings","actionName":"get","skip":true} module=systemSettings submodule=get app=main reqId=a7cf1222-2ba4-4f66-a971-929bc7b92839 dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] acl params                                  [39m module=systemSettings submodule=get app=main reqId=a7cf1222-2ba4-4f66-a971-929bc7b92839 dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] acl parsedParams                            [39m module=systemSettings submodule=get app=main reqId=a7cf1222-2ba4-4f66-a971-929bc7b92839 dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"roles","action":"check"},"resourceName":"roles","actionName":"check","skip":true} module=roles submodule=check app=main reqId=b17289b3-9eaa-4279-bf59-e89eab176971 dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] acl params                                  [39m module=roles submodule=check app=main reqId=b17289b3-9eaa-4279-bf59-e89eab176971 dataSourceKey=main
+[34m2025-11-15 21:10:52 [debug] acl parsedParams                            [39m module=roles submodule=check app=main reqId=b17289b3-9eaa-4279-bf59-e89eab176971 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"userWorkflowTasks","actionName":"listMine","skip":true} module=userWorkflowTasks submodule=listMine app=main reqId=f0a599bd-561d-4b14-ae91-3b6d14f62ca5 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl params                                  [39m module=userWorkflowTasks submodule=listMine app=main reqId=f0a599bd-561d-4b14-ae91-3b6d14f62ca5 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl parsedParams                            [39m module=userWorkflowTasks submodule=listMine app=main reqId=f0a599bd-561d-4b14-ae91-3b6d14f62ca5 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"blockTemplates","actionName":"list","skip":true} module=blockTemplates submodule=list app=main reqId=32b68e76-d97b-4280-b61f-641bca685116 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl params                                  [39m module=blockTemplates submodule=list app=main reqId=32b68e76-d97b-4280-b61f-641bca685116 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl parsedParams                            [39m module=blockTemplates submodule=list app=main reqId=32b68e76-d97b-4280-b61f-641bca685116 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"themeConfig","actionName":"list","skip":true} module=themeConfig submodule=list app=main reqId=21fcaefa-8b23-4b9e-a2ae-5425cb7b4945 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl params                                  [39m module=themeConfig submodule=list app=main reqId=21fcaefa-8b23-4b9e-a2ae-5425cb7b4945 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl parsedParams                            [39m module=themeConfig submodule=list app=main reqId=21fcaefa-8b23-4b9e-a2ae-5425cb7b4945 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"environmentVariables","action":"list"},"resourceName":"environmentVariables","actionName":"list","skip":true} app=main reqId=91444097-4897-4a9b-b189-bf44a1d44291 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl params                                  [39m app=main reqId=91444097-4897-4a9b-b189-bf44a1d44291 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl parsedParams                            [39m app=main reqId=91444097-4897-4a9b-b189-bf44a1d44291 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"desktopRoutes","actionName":"listAccessible","skip":true} module=desktopRoutes submodule=listAccessible app=main reqId=27530eb6-5ef0-42be-af69-8cdfa68f8041 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl params                                  [39m module=desktopRoutes submodule=listAccessible app=main reqId=27530eb6-5ef0-42be-af69-8cdfa68f8041 dataSourceKey=main
+[34m2025-11-15 21:10:53 [debug] acl parsedParams                            [39m module=desktopRoutes submodule=listAccessible app=main reqId=27530eb6-5ef0-42be-af69-8cdfa68f8041 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"asyncTasks","actionName":"list","skip":true} module=asyncTasks submodule=list app=main reqId=efb0f5b6-67e2-4af9-8d19-96089f1e7e89 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=asyncTasks submodule=list app=main reqId=efb0f5b6-67e2-4af9-8d19-96089f1e7e89 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=asyncTasks submodule=list app=main reqId=efb0f5b6-67e2-4af9-8d19-96089f1e7e89 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"dataSources","action":"listEnabled"},"resourceName":"dataSources","actionName":"listEnabled","skip":true} module=dataSources submodule=listEnabled app=main reqId=f2ed0757-77f1-4ce2-93ce-b23f4e6a6706 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=dataSources submodule=listEnabled app=main reqId=f2ed0757-77f1-4ce2-93ce-b23f4e6a6706 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=dataSources submodule=listEnabled app=main reqId=f2ed0757-77f1-4ce2-93ce-b23f4e6a6706 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"myInAppMessages","actionName":"count","skip":true} module=myInAppMessages submodule=count app=main reqId=d6c93530-ff82-44c7-bc0a-64ecb65e6d86 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=myInAppMessages submodule=count app=main reqId=d6c93530-ff82-44c7-bc0a-64ecb65e6d86 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=myInAppMessages submodule=count app=main reqId=d6c93530-ff82-44c7-bc0a-64ecb65e6d86 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"uiSchemaTemplates","action":"list"},"resourceName":"uiSchemaTemplates","actionName":"list","skip":true} module=uiSchemaTemplates submodule=list app=main reqId=51429787-f346-4a00-b6b6-239ca8ce7d3b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=uiSchemaTemplates submodule=list app=main reqId=51429787-f346-4a00-b6b6-239ca8ce7d3b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=uiSchemaTemplates submodule=list app=main reqId=51429787-f346-4a00-b6b6-239ca8ce7d3b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":null,"resourceName":"app","actionName":"getInfo","skip":true} module=app submodule=getInfo app=main reqId=b9c0f313-6f15-4f1d-91a7-32f0b789a13b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=app submodule=getInfo app=main reqId=b9c0f313-6f15-4f1d-91a7-32f0b789a13b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=app submodule=getInfo app=main reqId=b9c0f313-6f15-4f1d-91a7-32f0b789a13b dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collectionCategories","action":"list"},"resourceName":"collectionCategories","actionName":"list","skip":true} module=collectionCategories submodule=list app=main reqId=3b1c040a-80c3-43c6-bd61-9258dd77ef07 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=collectionCategories submodule=list app=main reqId=3b1c040a-80c3-43c6-bd61-9258dd77ef07 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl parsedParams                            [39m module=collectionCategories submodule=list app=main reqId=3b1c040a-80c3-43c6-bd61-9258dd77ef07 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"listMeta"},"resourceName":"collections","actionName":"listMeta","skip":true} module=collections submodule=listMeta app=main reqId=9ea439b1-a33d-4527-aa30-acc24d06f834 dataSourceKey=main
+[34m2025-11-15 21:10:55 [debug] acl params                                  [39m module=collections submodule=listMeta app=main reqId=9ea439b1-a33d-4527-aa30-acc24d06f834 dataSourceKey=main
+[34m2025-11-15 21:10:56 [debug] acl parsedParams                            [39m module=collections submodule=listMeta app=main reqId=9ea439b1-a33d-4527-aa30-acc24d06f834 dataSourceKey=main
+[34m2025-11-15 21:10:57 [debug] ctx permission                              [39m meta={"can":{"role":"root","resource":"collections","action":"list"},"resourceName":"collections","actionName":"list","skip":true} module=collections submodule=list app=main reqId=d715f9f2-598f-481c-9386-250e9754c46a dataSourceKey=main
+[34m2025-11-15 21:10:57 [debug] acl params                                  [39m module=collections submodule=list app=main reqId=d715f9f2-598f-481c-9386-250e9754c46a dataSourceKey=main
+[34m2025-11-15 21:10:57 [debug] acl parsedParams                            [39m module=collections submodule=list app=main reqId=d715f9f2-598f-481c-9386-250e9754c46a dataSourceKey=main
+[34m2025-11-15 21:11:49 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:11:49 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:12:51 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:12:51 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:13:52 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:13:52 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:14:54 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:14:54 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:15:56 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:15:56 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:16:56 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:16:56 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:17:57 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:17:57 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:18:59 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:18:59 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:20:00 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:20:00 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:21:02 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:21:02 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:22:03 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:22:03 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:23:05 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:23:05 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:24:06 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:24:06 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:25:08 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:25:08 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:26:10 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:26:10 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:27:12 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:27:12 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:28:14 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:28:14 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:29:16 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:29:16 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:30:18 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:30:18 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:31:19 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:31:19 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:32:20 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:32:21 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:33:22 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:33:22 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:34:24 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:34:24 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:35:26 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:35:26 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:36:28 [debug] Running cleanup for completed tasks...      [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main
+[34m2025-11-15 21:36:28 [debug] Found 0 tasks to cleanup                    [39m module=application app=main reqId=a61d254d-12ec-4296-ab36-5ca2c6d5747e dataSourceKey=main

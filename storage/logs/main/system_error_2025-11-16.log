@@ -1,0 +1,518 @@
+[31m2025-11-16 00:14:09 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=438e56e7-3124-44d3-8571-f7b6c76ed0bf dataSourceKey=main
+[31m2025-11-16 00:16:31 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=533f539f-b7a5-41a2-88ac-d81b0080643d dataSourceKey=main
+[31m2025-11-16 00:32:26 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=837f3feb-07e4-49b8-b015-9dd1b99bc261 dataSourceKey=main
+[31m2025-11-16 00:36:48 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=e421a991-7de2-4420-9269-8a62f989f38f dataSourceKey=main
+[31m2025-11-16 00:43:00 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=af6949e1-9008-49cf-966d-9c5f3c112ae8 dataSourceKey=main
+[31m2025-11-16 00:46:07 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=4cd3d95c-0690-4ee8-8ec2-3b8f3748bf48 dataSourceKey=main
+[31m2025-11-16 00:48:08 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=0a16901c-d78e-47b4-a5de-01c05eca93f4 dataSourceKey=main
+[31m2025-11-16 00:49:18 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=bf64a986-4900-45ad-9e29-91d09880f035 dataSourceKey=main
+[31m2025-11-16 00:50:20 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=831da073-7a2d-4e6a-81f7-95141d7e9365 dataSourceKey=main
+[31m2025-11-16 00:52:19 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=2f195ddc-6ae9-4ea5-8303-f386c0ec38a7 dataSourceKey=main
+[31m2025-11-16 00:52:44 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=bb425f29-318a-4c44-a1b2-7e1948a4d814 dataSourceKey=main
+[31m2025-11-16 01:05:13 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=008b83e0-063e-47f6-9f6a-8ff6873a237b dataSourceKey=main
+[31m2025-11-16 01:09:16 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=22cf56b7-f531-4f97-b76f-5d3041bef939 dataSourceKey=main
+[31m2025-11-16 01:12:18 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=2c6f7b79-3c97-4842-96df-5408e0fe7849 dataSourceKey=main
+[31m2025-11-16 01:12:55 [error] Cannot find module '@nocobase-app-dev/forex-exchange'[39m
+[31mRequire stack:[39m
+[31m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js[39m
+[31m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js[39m
+[31m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js[39m
+[31m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js[39m
+[31m- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts[39m stack=Error: Cannot find module '@nocobase-app-dev/forex-exchange'
+Require stack:
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/app-supervisor.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/index.js
+- /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/.app-dev/src/index.ts
+    at node:internal/modules/cjs/loader:1383:15
+    at nextResolveSimple (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1004)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:2630
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1542
+    at resolveTsPaths (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:760)
+    at /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-D46fvsV_.cjs:4:1102
+    at Module._resolveFilename (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsconfig-paths/src/register.ts:115:36)
+    at m._resolveFilename (file:///home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/tsx/dist/register-B7jrtLTO.mjs:1:789)
+    at Function.resolve (node:internal/modules/helpers:157:19)
+    at requireResolve (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/requireModule.js:51:20)
+    at getPluginBasePath (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/utils.js:517:93)
+    at _PluginManager.loadCommands (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:375:67)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:609:9) module=application app=main reqId=6780c2e3-e66b-4846-b5ff-c1ec3d55470f dataSourceKey=main
+[31m2025-11-16 01:12:55 [error] error: unknown command 'install-plugins'    [39m stack=CommanderError: error: unknown command 'install-plugins'
+    at _AppCommand._exit (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:449:26)
+    at _AppCommand.error (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:1591:10)
+    at _AppCommand.unknownCommand (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:1782:10)
+    at _AppCommand._parseCommand (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:1304:14)
+    at _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:16)
+    at _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:38) module=application app=main reqId=6780c2e3-e66b-4846-b5ff-c1ec3d55470f dataSourceKey=main
+[31m2025-11-16 01:13:32 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=0f7536d6-b1c8-485c-ae92-1f1e675bc082 dataSourceKey=main
+[31m2025-11-16 01:18:52 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=72af65f6-9cdd-41fc-8735-732655e6a273 dataSourceKey=main
+[31m2025-11-16 01:22:07 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AsyncEmitter.reload (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:502:5)
+    at async _AsyncEmitter.restart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:699:5)
+    at async _AsyncEmitter.tryReloadOrRestart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:687:7)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/pm.js:72:7)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=e84d9a17-2070-4f67-b625-88d2575d6921 dataSourceKey=main
+[31m2025-11-16 01:22:25 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=9eb1d385-6803-4b5d-994b-d1288bbcebb4 dataSourceKey=main
+[31m2025-11-16 01:23:06 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AsyncEmitter.reload (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:502:5)
+    at async _AsyncEmitter.restart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:699:5)
+    at async _AsyncEmitter.tryReloadOrRestart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:687:7)
+    at async _PluginManager.enable (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:631:7)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/pm.js:70:7)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=ebe807c0-5641-41eb-9aaa-0668da53e73f dataSourceKey=main
+[31m2025-11-16 01:23:11 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AsyncEmitter.reload (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:502:5)
+    at async _AsyncEmitter.restart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:699:5)
+    at async _AsyncEmitter.tryReloadOrRestart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:687:7)
+    at async _PluginManager.enable (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:633:7)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/pm.js:70:7)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=ebe807c0-5641-41eb-9aaa-0668da53e73f dataSourceKey=main
+[31m2025-11-16 01:23:15 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AsyncEmitter.reload (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:502:5)
+    at async _AsyncEmitter.restart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:699:5)
+    at async _AsyncEmitter.tryReloadOrRestart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:687:7)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/pm.js:72:7)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=ebe807c0-5641-41eb-9aaa-0668da53e73f dataSourceKey=main
+[31m2025-11-16 01:23:18 [error] Cannot read properties of undefined (reading 'actions')[39m stack=TypeError: Cannot read properties of undefined (reading 'actions')
+    at _AsyncEmitter.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/packages/plugins/@hakimdev/currency-converter-plugin/src/server/plugin.ts:22:27)
+    at _AsyncEmitter.emit (node:events:531:35)
+    at _AsyncEmitter.emit (node:domain:489:12)
+    at _AsyncEmitter.collection (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/database/lib/database.js:439:10)
+    at model.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/models/collection.js:91:28)
+    at CollectionRepository.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/repositories/collection-repository.js:98:35)
+    at async _AsyncEmitter.loadCollections (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:339:7)
+    at async _AsyncEmitter.emitAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/mixin/AsyncEmitter.js:66:7)
+    at async _AsyncEmitter.start (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:664:5)
+    at async _AsyncEmitter.restart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:700:5)
+    at async _AsyncEmitter.tryReloadOrRestart (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:687:7)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/pm.js:72:7)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=ebe807c0-5641-41eb-9aaa-0668da53e73f dataSourceKey=main
+[31m2025-11-16 01:28:06 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=1d6dbdc7-804f-439f-9e3b-4b0d21d02e86 dataSourceKey=main
+[31m2025-11-16 01:28:09 [error] Cannot read properties of undefined (reading 'actions')[39m stack=TypeError: Cannot read properties of undefined (reading 'actions')
+    at _AsyncEmitter.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/packages/plugins/@hakimdev/currency-converter-plugin/src/server/plugin.ts:22:28)
+    at _AsyncEmitter.emit (node:events:531:35)
+    at _AsyncEmitter.emit (node:domain:489:12)
+    at _AsyncEmitter.collection (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/database/lib/database.js:439:10)
+    at model.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/models/collection.js:91:28)
+    at CollectionRepository.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/repositories/collection-repository.js:98:35)
+    at async _AsyncEmitter.loadCollections (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:339:7)
+    at async _AsyncEmitter.emitAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/mixin/AsyncEmitter.js:66:7)
+    at async _AsyncEmitter.start (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:664:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:80:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=1d6dbdc7-804f-439f-9e3b-4b0d21d02e86 dataSourceKey=main
+[31m2025-11-16 01:33:47 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=fc0e3604-bd33-48f8-8929-05ec65982b6e dataSourceKey=main
+[31m2025-11-16 01:33:52 [error] Cannot read properties of undefined (reading 'getConfig')[39m stack=TypeError: Cannot read properties of undefined (reading 'getConfig')
+    at BasicAuth.checkToken (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/auth/lib/base/auth.js:146:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async _AsyncEmitter.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-auth/dist/server/plugin.js:179:17) module=application app=main reqId=fc0e3604-bd33-48f8-8929-05ec65982b6e dataSourceKey=main
+[31m2025-11-16 01:33:53 [error] Cannot read properties of undefined (reading 'actions')[39m stack=TypeError: Cannot read properties of undefined (reading 'actions')
+    at _AsyncEmitter.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/packages/plugins/@hakimdev/currency-converter-plugin/src/server/plugin.ts:27:28)
+    at _AsyncEmitter.emit (node:events:531:35)
+    at _AsyncEmitter.emit (node:domain:489:12)
+    at _AsyncEmitter.collection (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/database/lib/database.js:439:10)
+    at model.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/models/collection.js:91:28)
+    at CollectionRepository.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/repositories/collection-repository.js:98:35)
+    at async _AsyncEmitter.loadCollections (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:339:7)
+    at async _AsyncEmitter.emitAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/mixin/AsyncEmitter.js:66:7)
+    at async _AsyncEmitter.start (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:664:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:80:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=fc0e3604-bd33-48f8-8929-05ec65982b6e dataSourceKey=main
+[31m2025-11-16 01:34:36 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=3eb6919d-10c5-496d-a7e1-030bbe980d59 dataSourceKey=main
+[31m2025-11-16 01:34:40 [error] Cannot read properties of undefined (reading 'actions')[39m stack=TypeError: Cannot read properties of undefined (reading 'actions')
+    at _AsyncEmitter.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/packages/plugins/@hakimdev/currency-converter-plugin/src/server/plugin.ts:27:28)
+    at _AsyncEmitter.emit (node:events:531:35)
+    at _AsyncEmitter.emit (node:domain:489:12)
+    at _AsyncEmitter.collection (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/database/lib/database.js:439:10)
+    at model.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/models/collection.js:91:28)
+    at CollectionRepository.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/repositories/collection-repository.js:98:35)
+    at async _AsyncEmitter.loadCollections (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:339:7)
+    at async _AsyncEmitter.emitAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/utils/lib/mixin/AsyncEmitter.js:66:7)
+    at async _AsyncEmitter.start (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:664:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:80:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=3eb6919d-10c5-496d-a7e1-030bbe980d59 dataSourceKey=main
+[31m2025-11-16 01:35:44 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=c1000f50-4fee-40d9-b64b-f5a6b47e08ce dataSourceKey=main
+[31m2025-11-16 02:36:31 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=b6403ab5-58c8-40b7-b8ed-3b6419fdd906 dataSourceKey=main
+[31m2025-11-16 02:39:36 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=698496c7-10eb-474b-b027-ce36d420cc40 dataSourceKey=main
+[31m2025-11-16 02:40:23 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=bd624a1a-9fde-44d3-a412-d32895eff14d dataSourceKey=main
+[31m2025-11-16 02:42:06 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=839fc22d-1879-4557-8472-e479f54f3fd0 dataSourceKey=main
+[31m2025-11-16 02:42:40 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=86998ca3-60f3-4640-8b74-25505aae9f03 dataSourceKey=main
+[31m2025-11-16 02:45:48 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=0d3f689d-9abf-4851-9952-fb9dd32ca92c dataSourceKey=main
+[31m2025-11-16 02:48:24 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=e5a088e2-b9a2-477a-8e28-f82bbcd58d3f dataSourceKey=main
+[31m2025-11-16 02:49:20 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=8c97dc0a-45da-4a05-ba8f-cd5d18363f1d dataSourceKey=main
+[31m2025-11-16 02:50:36 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=bec17c03-289e-471f-9988-cafebc34c5a7 dataSourceKey=main
+[31m2025-11-16 02:56:10 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=d9918704-b80b-4ce3-8d0f-8d06b796e5a8 dataSourceKey=main
+[31m2025-11-16 03:18:57 [error] Please configure the request settings first [39m meta={"err":"BadRequestError: Please configure the request settings first\n    at Object.throw (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/koa/lib/context.js:97:11)\n    at PluginActionCustomRequestServer.send (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-action-custom-request/dist/server/actions/send.js:142:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async triggerWorkflowActionMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-workflow-action-trigger/dist/server/ActionTrigger.js:61:7)\n    at async dataTemplate (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/middlewares/data-template.js:36:3)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-multi-app-manager/dist/server/server.js:364:7\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-locale-tester/dist/server/plugin.js:71:7\n    at async setMainDepartment (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/set-main-department.js:33:3)\n    at async resetUserDepartmentsCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/reset-user-departments-cache.js:33:3)\n    at async destroyDepartmentCheck (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/destroy-department-check.js:57:3)\n    at async app.acl.use.after (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/server.js:546:9)\n    at async middlewares.add.tag (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:453:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/allow-manager.js:108:7\n    at async ACLMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:326:14)\n    at async setCurrentRole (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/middlewares/setCurrentRole.js:124:3)\n    at async blockChinaRegionList (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-field-china-region/dist/server/index.js:57:9)\n    at async app.resourcer.use.group (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-api-keys/dist/server/plugin.js:62:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:208:7\n    at async deleteRolesCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:197:7)\n    at async handleFieldSourceMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:437:7)\n    at async mergeReverseFieldWhenSaveCollectionField (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:411:7)\n    at async templateDataMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-block-template/dist/server/middlewares/templateData.js:45:3)"} module=customRequests submodule=send/nbil9a9qsjn method=error-handler app=main reqId=76c1a560-f60c-41d4-99af-1d824c6efdf4 dataSourceKey=main
+[31m2025-11-16 03:41:01 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=43841670-f857-418a-92cc-65554b436008 dataSourceKey=main
+[31m2025-11-16 13:09:19 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=f4875fa7-d721-4bd3-b02b-d0026a064e19 dataSourceKey=main
+[31m2025-11-16 13:11:46 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=f8fadb88-3487-4eb5-9cef-bd37f0731e9d dataSourceKey=main
+[31m2025-11-16 13:13:59 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=92a43731-d68e-4538-8a35-7670728eefcc dataSourceKey=main
+[31m2025-11-16 14:40:22 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=363f3c08-e092-406a-b663-2e937907f222 dataSourceKey=main
+[31m2025-11-16 14:53:05 [error] Cannot find plugin '@nocobase-app-dev/forex-exchange'[39m stack=Error: Cannot find plugin '@nocobase-app-dev/forex-exchange'
+    at PluginManager.getPackageJson (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:134:13)
+    at async _PluginManager.add (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:317:29)
+    at async _PluginManagerRepository.init (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager-repository.js:192:7)
+    at async _PluginManager.initOtherPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:1048:5)
+    at async _PluginManager.initPlugins (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/plugin-manager/plugin-manager.js:359:5)
+    at async _AsyncEmitter.load (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:466:5)
+    at async _AppCommand.<anonymous> (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/commands/start.js:79:5)
+    at async _AppCommand.parseAsync (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/node_modules/commander/lib/command.js:935:5)
+    at async _AsyncEmitter.runAsCLI (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/application.js:611:23) module=application app=main reqId=84833644-46a5-40d0-bfb9-34082f84f337 dataSourceKey=main
+[31m2025-11-16 15:27:57 [error] Please configure the request settings first [39m meta={"err":"BadRequestError: Please configure the request settings first\n    at Object.throw (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/koa/lib/context.js:97:11)\n    at PluginActionCustomRequestServer.send (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-action-custom-request/dist/server/actions/send.js:142:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async triggerWorkflowActionMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-workflow-action-trigger/dist/server/ActionTrigger.js:61:7)\n    at async dataTemplate (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/middlewares/data-template.js:36:3)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-multi-app-manager/dist/server/server.js:364:7\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-locale-tester/dist/server/plugin.js:71:7\n    at async setMainDepartment (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/set-main-department.js:33:3)\n    at async resetUserDepartmentsCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/reset-user-departments-cache.js:33:3)\n    at async destroyDepartmentCheck (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/destroy-department-check.js:57:3)\n    at async app.acl.use.after (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/server.js:546:9)\n    at async middlewares.add.tag (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:453:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/allow-manager.js:108:7\n    at async ACLMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:326:14)\n    at async setCurrentRole (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/middlewares/setCurrentRole.js:124:3)\n    at async blockChinaRegionList (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-field-china-region/dist/server/index.js:57:9)\n    at async app.resourcer.use.group (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-api-keys/dist/server/plugin.js:62:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:208:7\n    at async deleteRolesCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:197:7)\n    at async handleFieldSourceMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:437:7)\n    at async mergeReverseFieldWhenSaveCollectionField (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:411:7)\n    at async templateDataMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-block-template/dist/server/middlewares/templateData.js:45:3)"} module=customRequests submodule=send/jo3dk3lmmco method=error-handler app=main reqId=971c08e8-81ab-4840-9063-25c04c085456 dataSourceKey=main
+[31m2025-11-16 15:28:01 [error] Please configure the request settings first [39m meta={"err":"BadRequestError: Please configure the request settings first\n    at Object.throw (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/koa/lib/context.js:97:11)\n    at PluginActionCustomRequestServer.send (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-action-custom-request/dist/server/actions/send.js:142:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async triggerWorkflowActionMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-workflow-action-trigger/dist/server/ActionTrigger.js:61:7)\n    at async dataTemplate (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/server/lib/middlewares/data-template.js:36:3)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-multi-app-manager/dist/server/server.js:364:7\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-locale-tester/dist/server/plugin.js:71:7\n    at async setMainDepartment (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/set-main-department.js:33:3)\n    at async resetUserDepartmentsCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/reset-user-departments-cache.js:33:3)\n    at async destroyDepartmentCheck (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-departments/dist/server/middlewares/destroy-department-check.js:57:3)\n    at async app.acl.use.after (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/server.js:546:9)\n    at async middlewares.add.tag (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:453:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/allow-manager.js:108:7\n    at async ACLMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/acl/lib/acl.js:326:14)\n    at async setCurrentRole (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-acl/dist/server/middlewares/setCurrentRole.js:124:3)\n    at async blockChinaRegionList (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-field-china-region/dist/server/index.js:57:9)\n    at async app.resourcer.use.group (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-api-keys/dist/server/plugin.js:62:9)\n    at async /home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:208:7\n    at async deleteRolesCache (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-users/dist/server/server.js:197:7)\n    at async handleFieldSourceMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:437:7)\n    at async mergeReverseFieldWhenSaveCollectionField (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-data-source-main/dist/server/server.js:411:7)\n    at async templateDataMiddleware (/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/node_modules/@nocobase/plugin-block-template/dist/server/middlewares/templateData.js:45:3)"} module=customRequests submodule=send/jo3dk3lmmco method=error-handler app=main reqId=9c06811a-1ea2-426c-9d76-c1f67cb06602 dataSourceKey=main

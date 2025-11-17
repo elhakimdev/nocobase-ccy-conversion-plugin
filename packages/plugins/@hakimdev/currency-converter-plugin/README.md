@@ -1,0 +1,1 @@
+# @hakimdev/currency-converter-plugin

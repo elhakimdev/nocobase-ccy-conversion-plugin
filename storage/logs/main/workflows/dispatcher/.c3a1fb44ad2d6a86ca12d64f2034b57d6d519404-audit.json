@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/logs/main/workflows/dispatcher/.c3a1fb44ad2d6a86ca12d64f2034b57d6d519404-audit.json",
+    "files": [
+        {
+            "date": 1763205367673,
+            "name": "/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/logs/main/workflows/dispatcher/2025-11-15.log",
+            "hash": "41a5ec06c8e25d219548b47429401b916b40f4adf89967336c6df29ec4c44395"
+        },
+        {
+            "date": 1763226674174,
+            "name": "/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/logs/main/workflows/dispatcher/2025-11-16.log",
+            "hash": "2f6e033f16f56cad775801a61a5351dbbd04a395865a7519d267c3b6c0f853c5"
+        },
+        {
+            "date": 1763396232115,
+            "name": "/home/elhakimdev99/projects/nocobase-projects/local-nocobase-app/storage/logs/main/workflows/dispatcher/2025-11-17.log",
+            "hash": "02fafb7fa4fd8c36bbf5cabef246265cec5bef7ce44bfcc679018e0429834ca2"
+        }
+    ],
+    "hashType": "sha256"
+}

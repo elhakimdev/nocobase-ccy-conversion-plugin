@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@@/*": [
+        ".dumi/tmp/*"
+      ],
+      "@hakimdev/currency-converter-plugin/client": [
+        "packages/plugins/@hakimdev/currency-converter-plugin/src/client"
+      ],
+      "@hakimdev/currency-converter-plugin/package.json": [
+        "packages/plugins/@hakimdev/currency-converter-plugin/package.json"
+      ],
+      "@hakimdev/currency-converter-plugin": [
+        "packages/plugins/@hakimdev/currency-converter-plugin/src"
+      ]
+    }
+  }
+}

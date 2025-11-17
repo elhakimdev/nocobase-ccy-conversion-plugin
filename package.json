@@ -1,0 +1,50 @@
+{
+  "name": "local-nocobase-app",
+  "private": true,
+  "workspaces": [
+    "packages/*/*",
+    "packages/*/*/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "nocobase": "nocobase",
+    "pm": "nocobase pm",
+    "pm2": "nocobase pm2",
+    "dev": "nocobase dev",
+    "start": "nocobase start",
+    "clean": "nocobase clean",
+    "build": "nocobase build",
+    "test": "nocobase test",
+    "e2e": "nocobase e2e",
+    "tar": "nocobase tar",
+    "postinstall": "nocobase postinstall",
+    "lint": "eslint ."
+  },
+  "resolutions": {
+    "cytoscape": "3.28.0",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "^18.0.0",
+    "react-router-dom": "6.28.1",
+    "react-router": "6.28.1",
+    "antd": "5.24.2",
+    "async": "^3.2.6",
+    "rollup": "4.24.0",
+    "semver": "^7.7.1"
+  },
+  "dependencies": {
+    "@nocobase/cli": "1.9.6",
+    "antd-mobile": "^5.41.1",
+    "antd-mobile-icons": "^0.3.0",
+    "mariadb": "^2.5.6",
+    "mysql2": "^3.14.0",
+    "pg": "^8.14.1",
+    "pg-hstore": "^2.3.4",
+    "pm2": "^6.0.5",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@nocobase/devtools": "1.9.6"
+  }
+}
